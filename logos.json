@@ -1,0 +1,794 @@
+[
+  {
+    "name": "ABC",
+    "slug": "abc",
+    "file": "logos/abc.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:American_Broadcasting_Company_Logo.svg",
+    "attribution": "American Broadcasting Companies, Inc."
+  },
+  {
+    "name": "CBS",
+    "slug": "cbs",
+    "file": "logos/cbs.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:CBS_Productions_Logo.svg",
+    "attribution": "Roselle Marasigan"
+  },
+  {
+    "name": "FOX",
+    "slug": "fox",
+    "file": "logos/fox.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Fox_Broadcasting_Company_logo_(2019).svg",
+    "attribution": "Fox Media LLC."
+  },
+  {
+    "name": "NBC",
+    "slug": "nbc",
+    "file": "logos/nbc.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:NBC_logo_2022.svg",
+    "attribution": "\u2122/\u00aeComcast (via NBCUniversal)"
+  },
+  {
+    "name": "A&E",
+    "slug": "a-e",
+    "file": "logos/a-e.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:A%26E_Network_logo.svg",
+    "attribution": "A&amp;E Networks - Loyalkaspar"
+  },
+  {
+    "name": "AMC",
+    "slug": "amc",
+    "file": "logos/amc.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:AMC_logo_2019.svg",
+    "attribution": "AMC"
+  },
+  {
+    "name": "Animal Planet",
+    "slug": "animal-planet",
+    "file": "logos/animal-planet.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Animal_Planet_logo.svg",
+    "attribution": "Discovery Communications"
+  },
+  {
+    "name": "BBC America",
+    "slug": "bbc-america",
+    "file": "logos/bbc-america.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:BBC_America_logo_2021.svg",
+    "attribution": "BBC Studios"
+  },
+  {
+    "name": "Bravo",
+    "slug": "bravo",
+    "file": "logos/bravo.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Bravo_2024.svg",
+    "attribution": "NBCUniversal"
+  },
+  {
+    "name": "CMT",
+    "slug": "cmt",
+    "file": "logos/cmt.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Country_Music_Television_logo_(2000_variant).svg",
+    "attribution": "Country Music Television, Inc."
+  },
+  {
+    "name": "Comedy Central",
+    "slug": "comedy-central",
+    "file": "logos/comedy-central.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Polsat_Comedy_Central_Extra_logo.svg",
+    "attribution": "Paramount Skydance / Polsat"
+  },
+  {
+    "name": "Comet",
+    "slug": "comet",
+    "file": "logos/comet.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Comet_TV_2015_logo.svg",
+    "attribution": "Sinclair Broadcast Group"
+  },
+  {
+    "name": "Discovery Science",
+    "slug": "discovery-science",
+    "file": "logos/discovery-science.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Discovery_Science_-_Logo_2012.svg",
+    "attribution": "Discovery Communications"
+  },
+  {
+    "name": "Discovery",
+    "slug": "discovery",
+    "file": "logos/discovery.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Discovery_Channel_-_Logo_2019.svg",
+    "attribution": "Discovery Communications, LLC"
+  },
+  {
+    "name": "DogTV",
+    "slug": "dogtv",
+    "file": "logos/dogtv.svg",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:DOGTV_logo.svg",
+    "attribution": "AxG"
+  },
+  {
+    "name": "E! Entertainment",
+    "slug": "e-entertainment",
+    "file": "logos/e-entertainment.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:E!_Logo_Flat_2012.svg",
+    "attribution": "Versant"
+  },
+  {
+    "name": "FX",
+    "slug": "fx",
+    "file": "logos/fx.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:FX_Comedy_Logo_2023.svg",
+    "attribution": "The Walt Disney Company Polska sp. z o.o."
+  },
+  {
+    "name": "FXX",
+    "slug": "fxx",
+    "file": "logos/fxx.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:FXX_Logo.svg",
+    "attribution": "Twentieth Century Fox Film Corporation"
+  },
+  {
+    "name": "Food Network",
+    "slug": "food-network",
+    "file": "logos/food-network.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Food-Network-Logo.svg",
+    "attribution": "Food Network"
+  },
+  {
+    "name": "Freeform",
+    "slug": "freeform",
+    "file": "logos/freeform.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Freeform_Fox_Family_Channel_logo.svg",
+    "attribution": "Freeform (TV channel)"
+  },
+  {
+    "name": "Game Show Network",
+    "slug": "game-show-network",
+    "file": "logos/game-show-network.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Game_Show_Network_2018.svg",
+    "attribution": "Game Show Network"
+  },
+  {
+    "name": "HGTV",
+    "slug": "hgtv",
+    "file": "logos/hgtv.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:HGTV_US_Logo_2015.svg",
+    "attribution": "Discovery Inc."
+  },
+  {
+    "name": "World Fishing Network",
+    "slug": "world-fishing-network",
+    "file": "logos/world-fishing-network.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:WFN_2014_logo.svg",
+    "attribution": "World Fishing Network"
+  },
+  {
+    "name": "IFC",
+    "slug": "ifc",
+    "file": "logos/ifc.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:IFC_2018_logo.svg",
+    "attribution": "IFC"
+  },
+  {
+    "name": "ION TV",
+    "slug": "ion-tv",
+    "file": "logos/ion-tv.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Ion_Television_logo.svg",
+    "attribution": "w:ION Media Networks"
+  },
+  {
+    "name": "Investigation Discovery",
+    "slug": "investigation-discovery",
+    "file": "logos/investigation-discovery.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Investigation_Discovery_Logo_2018.svg",
+    "attribution": "Discovery Communications"
+  },
+  {
+    "name": "Logo",
+    "slug": "logo",
+    "file": "logos/logo.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Logo_TV_2015.svg",
+    "attribution": "Viacom International Inc."
+  },
+  {
+    "name": "MTV2",
+    "slug": "mtv2",
+    "file": "logos/mtv2.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:MTV2Pop.svg",
+    "attribution": "Viacom CBS"
+  },
+  {
+    "name": "MTV",
+    "slug": "mtv",
+    "file": "logos/mtv.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Logo_MTV_EMA_2022.svg",
+    "attribution": "MTV"
+  },
+  {
+    "name": "NASA+",
+    "slug": "nasa",
+    "file": "logos/nasa.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:NASA_logo_(2023_colors).svg",
+    "attribution": "NASA"
+  },
+  {
+    "name": "Nat Geo",
+    "slug": "nat-geo",
+    "file": "logos/nat-geo.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:National_Geographic_Documentary_Films_logo.svg",
+    "attribution": "National Geographic Partners, LLC"
+  },
+  {
+    "name": "Paramount",
+    "slug": "paramount",
+    "file": "logos/paramount.svg",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Paramount_Network_wordmark_(Black).svg",
+    "attribution": "Paramount Pictures Corporation"
+  },
+  {
+    "name": "Syfy",
+    "slug": "syfy",
+    "file": "logos/syfy.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Syfy-HD-Logo.svg",
+    "attribution": "Syfy HD"
+  },
+  {
+    "name": "TBS",
+    "slug": "tbs",
+    "file": "logos/tbs.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:TBS_logo_2016.svg",
+    "attribution": "Warner Bros. Discovery - Sean Heisler"
+  },
+  {
+    "name": "TLC",
+    "slug": "tlc",
+    "file": "logos/tlc.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:TLC_Logo.svg",
+    "attribution": "Discovery Communications, LLC"
+  },
+  {
+    "name": "TNT",
+    "slug": "tnt",
+    "file": "logos/tnt.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:TNT_Logo_2016.svg",
+    "attribution": "Turner Network Television, Inc."
+  },
+  {
+    "name": "TVLand",
+    "slug": "tvland",
+    "file": "logos/tvland.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:TV_Land_Logo.svg",
+    "attribution": "Viacom International Inc."
+  },
+  {
+    "name": "Weather Channel",
+    "slug": "weather-channel",
+    "file": "logos/weather-channel.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Weather_Channel_logo_2005-present.svg",
+    "attribution": "The Weather Channel"
+  },
+  {
+    "name": "Travel Channel",
+    "slug": "travel-channel",
+    "file": "logos/travel-channel.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Travel_Channel_-_Logo.svg",
+    "attribution": "The Travel Channel, LLC"
+  },
+  {
+    "name": "USA",
+    "slug": "usa",
+    "file": "logos/usa.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:USA_Network_2025_logo.svg",
+    "attribution": "Bell Media / NBCUniversal"
+  },
+  {
+    "name": "VH1",
+    "slug": "vh1",
+    "file": "logos/vh1.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:VH1_Logo.svg",
+    "attribution": "Viacom Media Networks"
+  },
+  {
+    "name": "Vice",
+    "slug": "vice",
+    "file": "logos/vice.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Vice_TV_logo.svg",
+    "attribution": "Vice TV"
+  },
+  {
+    "name": "truTV",
+    "slug": "trutv",
+    "file": "logos/trutv.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:TruTV_logo.svg",
+    "attribution": "Courtroom Television Network LLC"
+  },
+  {
+    "name": "Al Jazeera",
+    "slug": "al-jazeera",
+    "file": "logos/al-jazeera.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Aljazeera_eng.svg",
+    "attribution": "\u0645\u0631\u064a\u0645 \u0645\u062d\u0645\u062f \u0627\u0644\u063a\u0644\u0628\u0627\u0646"
+  },
+  {
+    "name": "BBC World News",
+    "slug": "bbc-world-news",
+    "file": "logos/bbc-world-news.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:BBC_News_Persian_2022_logo.svg",
+    "attribution": "British Broadcasting Corporation"
+  },
+  {
+    "name": "Bloomberg",
+    "slug": "bloomberg",
+    "file": "logos/bloomberg.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Bloomberg_Television_logo_white.svg",
+    "attribution": "File:Bloomberg Television logo.svg: The original uploader was AWeenieMan at English Wikipedia.\nderivative work: Fredddie"
+  },
+  {
+    "name": "C-SPAN",
+    "slug": "c-span",
+    "file": "logos/c-span.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:C-SPAN_Logo_(2019).svg",
+    "attribution": "C-SPAN"
+  },
+  {
+    "name": "C-SPAN 2",
+    "slug": "c-span-2",
+    "file": "logos/c-span-2.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:C-SPAN_Logo_(2019).svg",
+    "attribution": "C-SPAN"
+  },
+  {
+    "name": "C-SPAN 3",
+    "slug": "c-span-3",
+    "file": "logos/c-span-3.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:C-SPAN_Logo_(2019).svg",
+    "attribution": "C-SPAN"
+  },
+  {
+    "name": "CNBC",
+    "slug": "cnbc",
+    "file": "logos/cnbc.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:CNBC_logo.svg",
+    "attribution": "NBCUniversal"
+  },
+  {
+    "name": "CNN",
+    "slug": "cnn",
+    "file": "logos/cnn.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:CNN_Logo_(2014).svg",
+    "attribution": "Cable News Network"
+  },
+  {
+    "name": "Fox Business",
+    "slug": "fox-business",
+    "file": "logos/fox-business.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Fox_Business_Logo.svg",
+    "attribution": "Fox Business"
+  },
+  {
+    "name": "Fox News",
+    "slug": "fox-news",
+    "file": "logos/fox-news.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Fox_News_Channel_logo.svg",
+    "attribution": "Fox Corporation"
+  },
+  {
+    "name": "MS NOW",
+    "slug": "ms-now",
+    "file": "logos/ms-now.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:MS_NOW_logo.svg",
+    "attribution": "Versant"
+  },
+  {
+    "name": "NewsNation",
+    "slug": "newsnation",
+    "file": "logos/newsnation.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:NewsNation_logo.svg",
+    "attribution": "Nexstar Media Group"
+  },
+  {
+    "name": "Newsmax",
+    "slug": "newsmax",
+    "file": "logos/newsmax.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Newsmax_TV_Logo.png",
+    "attribution": "Newsmax TV"
+  },
+  {
+    "name": "HLN",
+    "slug": "hln",
+    "file": "logos/hln.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:HLN_(TV_network)_2017_logo.svg",
+    "attribution": "HLN (TV network)"
+  },
+  {
+    "name": "Cartoon Network",
+    "slug": "cartoon-network",
+    "file": "logos/cartoon-network.svg",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Full_Black_Cartoon_Network_Logo.svg",
+    "attribution": "Andrei2005Dogaru"
+  },
+  {
+    "name": "Boomerang",
+    "slug": "boomerang",
+    "file": "logos/boomerang.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Boomerang_2014_logo.svg",
+    "attribution": "The Cartoon Network, Inc."
+  },
+  {
+    "name": "Disney Channel",
+    "slug": "disney-channel",
+    "file": "logos/disney-channel.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:2017_Disney_Channel_logo.svg",
+    "attribution": "Disney Enterprises, Inc."
+  },
+  {
+    "name": "Disney XD",
+    "slug": "disney-xd",
+    "file": "logos/disney-xd.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:2015_Disney_XD_logo.svg",
+    "attribution": "Disney Enterprises, Inc. - 2veinte"
+  },
+  {
+    "name": "Nickelodeon",
+    "slug": "nickelodeon",
+    "file": "logos/nickelodeon.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Nickelodeon_2017_logo.svg",
+    "attribution": "Viacom International Inc."
+  },
+  {
+    "name": "ESPN8 The Ocho",
+    "slug": "espn8-the-ocho",
+    "file": "logos/espn8-the-ocho.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:ESPN8_The_Ocho_ESPN_Organization_Logo.svg",
+    "attribution": "ESPN Organization"
+  },
+  {
+    "name": "Cinemax West",
+    "slug": "cinemax-west",
+    "file": "logos/cinemax-west.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Cinemaxx_Logo_2025.svg",
+    "attribution": "CinemaxX Entertainment GmbH &amp; Co. KG"
+  },
+  {
+    "name": "Cinemax Action",
+    "slug": "cinemax-action",
+    "file": "logos/cinemax-action.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Cinemaxx_Logo_2025.svg",
+    "attribution": "CinemaxX Entertainment GmbH &amp; Co. KG"
+  },
+  {
+    "name": "Cinemax East",
+    "slug": "cinemax-east",
+    "file": "logos/cinemax-east.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Cinemaxx_Logo_2025.svg",
+    "attribution": "CinemaxX Entertainment GmbH &amp; Co. KG"
+  },
+  {
+    "name": "Cinemax Classic",
+    "slug": "cinemax-classic",
+    "file": "logos/cinemax-classic.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Cinemaxx_Logo_2025.svg",
+    "attribution": "CinemaxX Entertainment GmbH &amp; Co. KG"
+  },
+  {
+    "name": "Cinemax Hits",
+    "slug": "cinemax-hits",
+    "file": "logos/cinemax-hits.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Cinemaxx_Logo_2025.svg",
+    "attribution": "CinemaxX Entertainment GmbH &amp; Co. KG"
+  },
+  {
+    "name": "HBO Comedy",
+    "slug": "hbo-comedy",
+    "file": "logos/hbo-comedy.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:HBO_Max_Logo.svg",
+    "attribution": "Warner Bros. Discovery"
+  },
+  {
+    "name": "HBO Drama",
+    "slug": "hbo-drama",
+    "file": "logos/hbo-drama.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:HBO_Max_Logo.svg",
+    "attribution": "Warner Bros. Discovery"
+  },
+  {
+    "name": "HBO Hits",
+    "slug": "hbo-hits",
+    "file": "logos/hbo-hits.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:HBO_Max_Logo.svg",
+    "attribution": "Warner Bros. Discovery"
+  },
+  {
+    "name": "HBO West",
+    "slug": "hbo-west",
+    "file": "logos/hbo-west.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:HBO_Max_Logo.svg",
+    "attribution": "Warner Bros. Discovery"
+  },
+  {
+    "name": "MGM+",
+    "slug": "mgm",
+    "file": "logos/mgm.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Amazon_MGM_Studios_Logo_2.svg",
+    "attribution": "Amazon Content Services LLC"
+  },
+  {
+    "name": "Showtime 2",
+    "slug": "showtime-2",
+    "file": "logos/showtime-2.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Paramount%2B_with_Showtime_logo.svg",
+    "attribution": "Skydance Corporation, Skydance"
+  },
+  {
+    "name": "Showtime Extreme",
+    "slug": "showtime-extreme",
+    "file": "logos/showtime-extreme.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Paramount%2B_with_Showtime_logo.svg",
+    "attribution": "Skydance Corporation, Skydance"
+  },
+  {
+    "name": "Showtime Next",
+    "slug": "showtime-next",
+    "file": "logos/showtime-next.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Paramount%2B_with_Showtime_logo.svg",
+    "attribution": "Skydance Corporation, Skydance"
+  },
+  {
+    "name": "Showtime Showcase",
+    "slug": "showtime-showcase",
+    "file": "logos/showtime-showcase.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Paramount%2B_with_Showtime_logo.svg",
+    "attribution": "Skydance Corporation, Skydance"
+  },
+  {
+    "name": "Starz East",
+    "slug": "starz-east",
+    "file": "logos/starz-east.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Starz_HD_logo.svg",
+    "attribution": "Starz Inc."
+  },
+  {
+    "name": "Starz Cinema",
+    "slug": "starz-cinema",
+    "file": "logos/starz-cinema.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Starz_HD_logo.svg",
+    "attribution": "Starz Inc."
+  },
+  {
+    "name": "Starz Comedy",
+    "slug": "starz-comedy",
+    "file": "logos/starz-comedy.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Starz_HD_logo.svg",
+    "attribution": "Starz Inc."
+  },
+  {
+    "name": "Starz Encore Classic",
+    "slug": "starz-encore-classic",
+    "file": "logos/starz-encore-classic.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Starz_Encore_Logo_2022.svg",
+    "attribution": "Starz Entertainment Corporation"
+  },
+  {
+    "name": "Starz Encore East",
+    "slug": "starz-encore-east",
+    "file": "logos/starz-encore-east.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Starz_Encore_Logo_2022.svg",
+    "attribution": "Starz Entertainment Corporation"
+  },
+  {
+    "name": "Starz Encore Edge",
+    "slug": "starz-encore-edge",
+    "file": "logos/starz-encore-edge.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Starz_Encore_Logo_2022.svg",
+    "attribution": "Starz Entertainment Corporation"
+  },
+  {
+    "name": "TCM West",
+    "slug": "tcm-west",
+    "file": "logos/tcm-west.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:TCM_2021.svg",
+    "attribution": "Turner Classic Movies, Inc."
+  },
+  {
+    "name": "ABC WSB Atlanta",
+    "slug": "abc-wsb-atlanta",
+    "file": "logos/abc-wsb-atlanta.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:WSB-TV_logo_2010.svg",
+    "attribution": "Cox Media Group"
+  },
+  {
+    "name": "CBS 69 Atlanta",
+    "slug": "cbs-69-atlanta",
+    "file": "logos/cbs-69-atlanta.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:CBS_Atlanta_logo.svg",
+    "attribution": "CBS Broadcasting Inc."
+  },
+  {
+    "name": "FOX 5 Atlanta",
+    "slug": "fox-5-atlanta",
+    "file": "logos/fox-5-atlanta.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Fts-atlanta-a.svg",
+    "attribution": "Fox Television Stations"
+  },
+  {
+    "name": "Fox Sports 1",
+    "slug": "fox-sports-1",
+    "file": "logos/fox-sports-1.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:2015_Fox_Sports_1_logo.svg",
+    "attribution": "Fox Corporation"
+  },
+  {
+    "name": "Fox Sports 2",
+    "slug": "fox-sports-2",
+    "file": "logos/fox-sports-2.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Fox_sports_2_logo.svg",
+    "attribution": "Fox Sports"
+  },
+  {
+    "name": "ESPN",
+    "slug": "espn",
+    "file": "logos/espn.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:ESPN_Bet_logo_color.svg",
+    "attribution": "Penn Entertainment, Inc./ESPN Inc."
+  },
+  {
+    "name": "RuPaul's Drag Race",
+    "slug": "rupaul-s-drag-race",
+    "file": "logos/rupaul-s-drag-race.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:RuPaul%27s_Drag_Race_Logo.svg",
+    "attribution": "MTV / World of Wonder Productions"
+  },
+  {
+    "name": "The Price Is Right",
+    "slug": "the-price-is-right",
+    "file": "logos/the-price-is-right.svg",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Price_is_Right_Map.svg",
+    "attribution": "Connormah"
+  },
+  {
+    "name": "MTV Classic",
+    "slug": "mtv-classic",
+    "file": "logos/mtv-classic.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:MTV_Classic_2013_logo.svg",
+    "attribution": "Viacom International Media Networks"
+  },
+  {
+    "name": "Music Choice",
+    "slug": "music-choice",
+    "file": "logos/music-choice.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Music-choice-logo.svg",
+    "attribution": "Unknown authorUnknown author"
+  },
+  {
+    "name": "VEVO",
+    "slug": "vevo",
+    "file": "logos/vevo.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Vevo_logo.svg",
+    "attribution": "Universal Music Group, Sony Music Entertainment, Abu Dhabi Media Company, E1 Entertainment"
+  },
+  {
+    "name": "Cinemax Outer Max",
+    "slug": "cinemax-outer-max",
+    "file": "logos/cinemax-outer-max.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Cinemaxx_Logo_2025.svg",
+    "attribution": "CinemaxX Entertainment GmbH &amp; Co. KG"
+  },
+  {
+    "name": "Epix",
+    "slug": "epix",
+    "file": "logos/epix.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Epix_Logo_2019.svg",
+    "attribution": "MGM Holdings"
+  },
+  {
+    "name": "Epix Drive-In",
+    "slug": "epix-drive-in",
+    "file": "logos/epix-drive-in.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Epix_Logo_2019.svg",
+    "attribution": "MGM Holdings"
+  },
+  {
+    "name": "Epix Hits",
+    "slug": "epix-hits",
+    "file": "logos/epix-hits.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Epix_Logo_2019.svg",
+    "attribution": "MGM Holdings"
+  }
+]

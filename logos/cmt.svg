@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   version="1.1"
+   id="svg1"
+   width="400"
+   height="120"
+   viewBox="0 0 400 120"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <g
+     id="g1">
+    <rect
+       style="fill:#f11c32;stroke:none;stroke-width:3.78;stroke-linecap:round;stroke-dasharray:none;stroke-dashoffset:5.66929;stroke-opacity:1;paint-order:fill markers stroke;fill-opacity:1"
+       id="rect2-4-0-3"
+       width="123.22639"
+       height="118.29733"
+       x="0.88680649"
+       y="0.85133362" />
+    <path
+       id="rect1"
+       style="opacity:1;fill:#000000;stroke:none;stroke-width:3.77953;stroke-linecap:round;stroke-dashoffset:5.66929;paint-order:stroke fill markers"
+       d="M 0 0 L 0 120 L 125 120 L 125 0 L 0 0 z M 3 3 L 31.603516 3 C 16.588713 15.285505 5.8749997 35.17194 5.875 58.996094 C 5.8750012 84.296374 18.027267 104.41368 34.539062 117 L 3 117 L 3 3 z M 97.492188 3 L 122 3 L 122 117 L 114.81055 117 L 109.01367 79.496094 C 102.48966 89.04858 91.17753 95.017766 79.320312 95.046875 C 59.255088 95.046725 43.188103 78.954533 43.1875 59.103516 C 43.187012 39.251734 59.554786 23.158351 79.320312 23.158203 C 88.131708 23.15837 95.833571 26.188479 102.32422 31.441406 L 97.492188 3 z " />
+    <rect
+       style="fill:#1c8fbe;stroke:none;stroke-width:3.78;stroke-linecap:round;stroke-dasharray:none;stroke-dashoffset:5.66929;stroke-opacity:1;paint-order:fill markers stroke;fill-opacity:1"
+       id="rect2-4"
+       width="123.22639"
+       height="118.29733"
+       x="275.88681"
+       y="0.85133255" />
+    <path
+       id="rect1-6"
+       style="opacity:1;fill:#000000;stroke:none;stroke-width:3.77953;stroke-linecap:round;stroke-dashoffset:5.66929;paint-order:stroke fill markers"
+       d="M 275 0 L 275 120 L 400 120 L 400 0 L 275 0 z M 278 3 L 295.04297 3 L 295.32617 40.255859 L 335.02344 36.863281 L 341.35547 117 L 278 117 L 278 3 z M 397 31.566406 L 397 117 L 376.99023 117 L 370.28516 33.849609 L 397 31.566406 z " />
+    <rect
+       style="fill:#fad814;stroke:none;stroke-width:3.78;stroke-linecap:round;stroke-dasharray:none;stroke-dashoffset:5.66929;stroke-opacity:1;paint-order:fill markers stroke;fill-opacity:1"
+       id="rect2-4-0"
+       width="123.22639"
+       height="118.29733"
+       x="138.38681"
+       y="0.85133362" />
+    <path
+       id="rect1-6-6"
+       style="opacity:1;fill:#000000;stroke:none;stroke-width:3.77953;stroke-linecap:round;stroke-dashoffset:5.66929;paint-order:stroke fill markers"
+       d="m 137.5,0 v 120 h 125 V 0 Z m 44.109,3 h 62.367 L 204.83183,69.44617 Z M 170.4668,61.855469 189.69727,117 H 164.075 Z M 240.72656,65.40319 237.82227,117 H 209.527 Z" />
+  </g>
+</svg>
