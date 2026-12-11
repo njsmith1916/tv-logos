@@ -6,7 +6,7 @@ Commands:
   search [--only slug,slug] [--redo]   find best-guess Commons files for rows in channels.csv
   show SLUG [--query "text"]           list the top results for one channel, with scores
   set SLUG "File:Name.svg"             pin a specific Commons file for a channel (marks approved)
-  download [--all] [--force] [--png-width N]
+  download [--all] [--force] [--png-width N]   (N saves PNG renders to logos_png/)
   index                                build logos.json and LOGO_TABLE.md
 
 status column in channels.csv:
@@ -283,13 +283,15 @@ def cmd_set(args):
 
 def cmd_download(args):
     rows = read_manifest()
-    LOGO_DIR.mkdir(exist_ok=True)
+    # With --png-width, every logo (SVGs included) is saved as a PNG in logos_png/
+    out_dir = Path("logos_png") if args.png_width else LOGO_DIR
+    out_dir.mkdir(exist_ok=True)
     for r in rows:
         if not r["commons_file"]:
             continue
         if r["status"] != "approved" and not args.all:
             continue
-        existing = [f for f in LOGO_DIR.glob(f"{r['slug']}.*") if f.name != ".gitkeep"]
+        existing = [f for f in out_dir.glob(f"{r['slug']}.*") if f.name != ".gitkeep"]
         if existing and not args.force:
             print(f"skip (already have): {existing[0]}")
             continue
@@ -298,9 +300,12 @@ def cmd_download(args):
             print(f"MISSING on Commons: {r['commons_file']} ({r['name']})")
             continue
         is_svg = info["mime"] == "image/svg+xml"
-        url = info["thumburl"] if (args.png_width and info["thumburl"] and not is_svg) else info["url"]
-        ext = ".svg" if is_svg else Path(info["url"]).suffix.lower() or ".png"
-        dest = LOGO_DIR / f"{r['slug']}{ext}"
+        if args.png_width and info["thumburl"]:
+            url, ext = info["thumburl"], ".png"
+        else:
+            url = info["url"]
+            ext = ".svg" if is_svg else Path(info["url"]).suffix.lower() or ".png"
+        dest = out_dir / f"{r['slug']}{ext}"
         if dest.exists() and not args.force:
             print(f"skip (exists): {dest}")
         else:
@@ -321,6 +326,7 @@ def cmd_index(args):
     lines = ["| Channel | Logo | License | Source |", "|---|---|---|---|"]
     for r in rows:
         files = [f for f in LOGO_DIR.glob(f"{r['slug']}.*") if f.name != ".gitkeep"]
+        files += [f for f in Path("logos_png").glob(f"{r['slug']}.*")] if not files else []
         if not files:
             continue
         f = files[0]

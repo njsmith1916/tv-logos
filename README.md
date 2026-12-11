@@ -9,7 +9,7 @@ included here for identification purposes only, with no claim of ownership and n
 endorsement implied. Per-file license and source info is in [`logos.json`](logos.json)
 and [`channels.csv`](channels.csv).
 
-**Takedown requests:** open an issue or email YOUR-EMAIL and the file will be removed promptly.
+**Takedown requests:** open an issue or email njustinsmith1916@gmail.com and the file will be removed promptly.
 
 ## Layout
 
